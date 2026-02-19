@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box shadow and text shadow</title>
+    <style>
+        .container{
+            display:flex
+        }
+        .card{
+            padding: 23px 12px;
+            margin: 23px 12px;
+            /* border: 2px solid red; */
+            background-color: burlywood;
+            box-shadow: 10px 13px green;
+            /* box-shadow:offset-x offset -y color  */
+            /* box-shadow:offset-x offset -y blurradius  */
+            /* box-shadow:offset-x offset -y blur-radius color spread radius color   */
+            /* box-shadow: -10px -13px green; */
+
+            /* blur radius  */
+            /* box-shadow: -7px -5px 10px green; */
+
+            /* spread radius color  */
+            /* box-shadow: -7px -5px 10px 34px green; */
+            
+            /* andar ki taraph shadow */
+            /* box-shadow: inset 3px 5px green; */
+
+            /* box-shadow: 3px 5px green,4px 6px red; */
+            
+
+        }
+        .card h2{
+            /* text-shadow: 3px 4px red; */
+            /* text-shadow: 3px 2px 2px white; */
+            text-shadow: -3px -2px 2px white;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card" id="card-1">
+            <h2>card1</h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ad molestiae dignissimos tempore delectus illum, totam praesentium nesciunt soluta iste esse, nostrum tempora expedita quasi, suscipit rerum. Nobis soluta hic nam.</p>
+        </div>
+        <div class="card" id="card-2">
+            <h2>card2</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi, neque sit magnam, voluptatem quaerat esse ex dicta error fugit, facilis dolore perferendis molestiae eos voluptas adipisci ipsa? Sit, laboriosam et.</p>
+        </div>
+        <div class="card" id="card-3">
+            <h2>card3</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium nam maiores odit, magni consequuntur odio? Ut odio at perspiciatis dignissimos obcaecati assumenda quam animi amet delectus necessitatibus, sit distinctio asperiores.</p>
+        </div>
+        
+    </div>
+</body>
+</html>

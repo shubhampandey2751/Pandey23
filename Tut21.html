@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+< html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aligenment</title>
+    <style>
+        * {
+            /* iska matlab jo margin ya padding set karke vo height aur width pe effrct nahi kargea  */
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Lucida Console", "Courier New", monospace;
+        }
+
+        .container {
+            width: 900px;
+            border: 3px solid red;
+            /* it is put in center  */
+            margin: auto;  
+            background-color: aqua;
+            /* margin: 33px auto;   in y  */
+
+        } 
+
+        .item {
+            border: 3px solid yellow;
+            /* margin bahar lagta hai aur height ko adjust karta hai  */
+            margin: 12px 3px;
+            /* padding andar me hi shift hota hai aur width ko adjust karta hai  */
+            padding: 12px 3px;  
+            background-color: rebeccapurple;
+        }
+
+        #fruit {
+            float: left;
+            width: 48%;
+        }
+   
+        #computer {
+            float: right;
+            width: 48%;
+        }
+
+        #stationary {
+
+            /* float: left; */
+            /*koi bhi left/right me element allowed nahi ahi*/
+            /* clear -> ye jo hota hai jo bhi direction me overlap kar raha hai usko khatm kar deta hai  */
+            /* clear:left; */
+            clear: both;
+            width: 98%;
+
+        }
+
+        p,
+        h3 {
+            /* text-align: right; */
+            /* text-align: left; */
+            /* text-align: center;  */
+            text-align: justify; /* pehle jaisa */
+        }
+
+        h1 {
+            /* margin: auto; */
+            margin: 23px auto;
+            width: 455px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Welcome to my store</h1>
+        <!-- #fruits.item -->
+        <div id="fruit" class="item">
+            <!-- p#fruitspara.para -->
+            <h3>Fruits</h3>
+            <p id="fruitspara" class="para">Lorem ipsum, dolor Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Iste, ratione maxime officiis repudiandae ipsum fugit minima laudantium beatae, ut fugiat eum, molestias
+                harum corrupti explicabo. sit amet consectetur adipisicing elit. Nihil, velit? Lorem ipsum dolor sit
+                amet consectetur adipisicing elit. Repellat aspernatur, quaerat debitis eligendi laborum rem. Sunt vero
+                possimus quaerat nostrum obcaecati quis et unde eligendi, in odio laboriosam facere autem!</p>
+        </div>
+        <div id="computer" class="item">
+            <!-- p#fruitspara.para -->
+            <h3>Computer</h3>
+            <p id="computerpara" class="para">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nihil,
+                velitLorem?Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe deleniti cum architecto Lorem
+                ipsum dolor sit amet consectetur adipisicing elit. Dolorem, earum minima. Nemo, officia obcaecati magnam
+                ullam ut expedita. Asperiores quod illum dolorem quam neque possimus? Ea, ipsa vitae totam modi
+                exercitationem facere beatae illum. tempora voluptatibus, necessitatibus vitae reprehenderit molestias
+                maxime, voluptas iure id ex laborum, quia assumenda tempore maiores blanditiis corrupti.
+            </p>
+        </div>
+        <div id="stationary" class="item">
+            <!-- p#fruitspara.para -->
+            <h3>Stationary</h3>
+            <p id="stationarypara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit iusto ad
+                sequi tempora distinctio deserunt provident recusandae at sint id dolore quo corporis ex, delectus autem
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas pariatur tempora sed minima ab
+                corrupti deleniti aspernatur laudantium aliquam animi molestias, distinctio reiciendis dolore officiis,
+                voluptatibus id. Error officia qui eum debitis, aliquid sunt! nam perspiciatis dicta! Maxime?
+        </div>
+        <div id="glasses" class="item">
+            <!-- p#fruitspara.para -->
+            <h3>Glasses</h3>
+            <p id="glassespara" class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit iusto ad
+                sequi tempora distinctio deserunt provident recusandae at sint id dolore quo corporis ex, delectus autem
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas pariatur tempora sed minima ab
+                corrupti deleniti aspernatur laudantium aliquam animi molestias, distinctio reiciendis dolore officiis,
+                voluptatibus id. Error officia qui eum debitis, aliquid sunt! nam perspiciatis dicta! Maxime?
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before and after pseudo selector</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+            margin: 0;
+            padding: 0;
+            background: url('$ curl https://api.unsplash.com/search/photos?query=wanderlust █') no-repeat center center/cover;
+        }
+        .navigation{
+            display: flex;
+            font-size: 20px;
+        }
+        /* header{
+            display: flex;
+            flex-direction: column;
+        } */
+        section{
+            display: flex;
+            /* border: 2px solid red; */
+            flex-direction: column;
+            margin: 3px 23px;
+            align-items: center;
+            height: 344px;
+            justify-content: center;   /* justify content centre is use to vertically center of item */
+        }
+        header::before{
+            background:url(https://images.unsplash.com/photo-1560707303-4e980ce876ad?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D) no-repeat center center/cover;
+            position: absolute;
+        }
+        h1{
+            /* font-size: 4rem; */
+        }
+        section::before{
+            content: "This is a content";
+        }
+        li{
+            list-style: none;
+            padding: 20px 23px;
+
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navigation">
+                <li class="item">Home</li>
+                <li class="item">About</li>
+                <li class="item">Service</li>
+                <li class="item">Contact us</li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h1>Welcome to coding world </h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Temporibus nesciunt repellat, veniam, illo consequatur corporis ut aliquid iste dolore molestiae deleniti in expedita voluptatum tempora aut. Et consequuntur recusandae tenetur.</p>
+    </section>
+    <hr>
+    
+</body>
+</html>

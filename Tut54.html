@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaction using alert,Prompt,Confirm</title>
+</head>
+<body>
+    <div class="container">
+        This is a page
+    </div>
+    <script>
+        // Alert is in browser javascript-Does not return anything
+        // alert("This is a message");
+
+        //Prompt in  js
+        // let name=prompt("what is your name","Guest");
+        // console.log(name);
+
+        //Confirm in js
+        let deletepost=confirm("Do you really want to delete this post");
+        if(deletepost){
+            //Code to delete the post
+            console.log("Your posthas been deleted successfully");
+        
+        }
+        else{
+            //Code to cancle deletion of the post
+            console.log("Your posthas not beendeleted")
+        }
+        
+
+
+
+    </script>
+</body>
+</html>

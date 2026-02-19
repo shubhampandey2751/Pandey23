@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo selectors & more designing</title>
+    <style>
+        .container{
+            border: 2px solid aqua;
+            background-color: rgb(223,245,201);
+            padding: 34px;
+            /* auto karne se center me aa jata hau  */
+            margin: 34px auto ; 
+            width:666px ;
+        }
+        a{
+            text-decoration-line:none; /*line delete ho jayega */
+        }
+        a:hover{ /* jab teer le jaye to color change ho jaye*/
+            color: rgb(22, 142, 38);
+            background-color: rgb(51, 0, 255);
+
+        }
+        /* pseudo selector  */
+        a:visited{
+            background-color: yellow;
+        }
+        a:active{
+            /* jaise uspe push karenge uska color change ho jayega  */
+            background-color: aqua;
+
+        }
+        .btn:hover{
+            color: darkgoldenrod;
+            background-color: rgb(223,245,201);
+            border: 2px solid black;
+        }
+        .btn{
+            background-color:red;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            padding: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 13px;
+            border-radius: 4px;
+        }
+
+    </style>
+
+</head>
+<body>
+    <!-- div.container#cont1 -->
+    <div class="container" id="cont1">
+        <h3>This is my heading</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nemo minus nisi eveniet quas voluptas ipsa aspernatur suscipit officiis doloremque voluptatem consectetur ipsam dolore reprehenderit exercitationem reiciendis aliquid sunt eius, pariatur nesciunt modi dolorem molestiae.</p>
+        <a href="https://yahoo.com" class="btn">Read more</a>
+        <button class="btn">Contact us</button>
+    </div>
+
+</body>
+</html>
